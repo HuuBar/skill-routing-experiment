@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "created_at": "2026-04-18",
+  "download_path": "C:\\Users\\16664\\Desktop\\claudecodetest\\datasets",
+  "total_datasets": 4,
+  "datasets": [
+    {
+      "key": "swe-bench",
+      "name": "SWE-bench",
+      "path": "./SWE-bench",
+      "status": "completed",
+      "source": "github",
+      "url": "https://github.com/princeton-nlp/SWE-bench",
+      "description": "真实GitHub issues代码修复数据集",
+      "size": "~500MB",
+      "license": "MIT",
+      "verified": true,
+      "metrics": ["Pass@1", "Pass@k"],
+      "scale": "2,294 issues from 12+ Python repos"
+    },
+    {
+      "key": "agent-benchmark",
+      "name": "AI Agent Benchmark Compendium",
+      "path": "./ai-agent-benchmark-compendium",
+      "status": "completed",
+      "source": "github",
+      "url": "https://github.com/philschmid/ai-agent-benchmark-compendium",
+      "description": "50+ AI agent基准测试汇总文档",
+      "size": "~10MB",
+      "license": "MIT",
+      "verified": true,
+      "metrics": ["documentation"],
+      "scale": "50+ benchmarks with links"
+    },
+    {
+      "key": "vercel-skills",
+      "name": "Vercel Skills",
+      "path": "./skills",
+      "status": "completed",
+      "source": "github",
+      "url": "https://github.com/vercel-labs/skills",
+      "description": "Vercel官方Claude Code skills",
+      "size": "~5MB",
+      "license": "查看仓库",
+      "verified": true,
+      "metrics": ["skill_count"],
+      "scale": "10+ production-ready skills"
+    },
+    {
+      "key": "daymade-skills",
+      "name": "Daymade Claude Code Skills",
+      "path": "./daymade-skills",
+      "status": "completed",
+      "source": "github",
+      "url": "https://github.com/daymade/claude-code-skills",
+      "description": "50个生产级社区skills",
+      "size": "~20MB",
+      "license": "MIT",
+      "verified": true,
+      "metrics": ["skill_count"],
+      "scale": "50 community skills"
+    }
+  ],
+  "missing_datasets": [
+    {
+      "key": "skillsbench",
+      "name": "SkillsBench",
+      "reason": "需联系作者获取",
+      "contact_info": "见 ../contact-skillsbench-authors.md",
+      "paper": "https://arxiv.org/abs/2602.12670",
+      "scale": "47,150 skills, 84 tasks"
+    }
+  ],
+  "huggingface_datasets": [
+    {
+      "name": "GAIA",
+      "dataset_id": "gaia-benchmark/GAIA",
+      "description": "通用AI助手基准",
+      "download_command": "from datasets import load_dataset; ds = load_dataset('gaia-benchmark/GAIA', '2023_all')"
+    },
+    {
+      "name": "ToolBench",
+      "dataset_id": "Maurus/ToolBench",
+      "description": "16,000+ API工具使用数据集",
+      "download_command": "from datasets import load_dataset; ds = load_dataset('Maurus/ToolBench')"
+    },
+    {
+      "name": "Mind2Web",
+      "dataset_id": "osunlp/Mind2Web",
+      "description": "网页操作数据集",
+      "download_command": "from datasets import load_dataset; ds = load_dataset('osunlp/Mind2Web')"
+    },
+    {
+      "name": "BFCL",
+      "dataset_id": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+      "description": "函数调用基准",
+      "download_command": "from datasets import load_dataset; ds = load_dataset('gorilla-llm/Berkeley-Function-Calling-Leaderboard')"
+    }
+  ],
+  "documentation": {
+    "classification_report": "./DATASET_CLASSIFICATION.md",
+    "quick_start": "./QUICK_START.md",
+    "contact_authors": "../contact-skillsbench-authors.md"
+  }
+}

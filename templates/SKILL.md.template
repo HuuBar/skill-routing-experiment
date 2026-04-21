@@ -1,0 +1,128 @@
+---
+name: {{skill_name}}
+description: {{skill_description}}
+type: skill
+version: 1.0.0
+author: {{author}}
+tags: {{tags}}
+---
+
+# {{skill_name}}
+
+## 概述
+
+{{skill_description}}
+
+本技能用于解决以下问题：
+- 问题1
+- 问题2
+- 问题3
+
+## 使用场景
+
+### 场景1: {{scenario_1}}
+当用户需要...时，本技能会...
+
+### 场景2: {{scenario_2}}
+当检测到...模式时，自动触发...
+
+## 触发模式
+
+- `/{{command_name}}` - 手动命令触发
+- 自动触发: 当检测到以下条件时:
+  - 条件1
+  - 条件2
+
+## 工作流
+
+### 步骤1: 初始化
+```
+具体操作说明...
+```
+
+### 步骤2: 处理
+```
+核心处理逻辑...
+```
+
+### 步骤3: 输出
+```
+预期输出格式...
+```
+
+## 输入/输出规范
+
+### 输入
+- **类型**: text/file/command
+- **格式**: 具体格式说明
+- **示例**: `示例输入`
+
+### 输出
+- **类型**: text/file/command
+- **格式**: 具体格式说明
+- **示例**: `示例输出`
+
+## 依赖
+
+### 必需
+- 依赖1: 版本要求
+- 依赖2: 版本要求
+
+### 可选
+- 可选依赖1: 用途说明
+
+## 配置
+
+```yaml
+# config.yaml
+key: value
+nested:
+  subkey: subvalue
+```
+
+## 参考文件
+
+- [参考文档1](path/to/doc1)
+- [示例代码](path/to/example)
+
+## 测试用例
+
+### 用例1: 正常流程
+```yaml
+input: |
+  测试输入内容
+expected_output: |
+  预期输出内容
+tags: [happy-path, core-functionality]
+```
+
+### 用例2: 边界条件
+```yaml
+input: |
+  边界测试输入
+expected_output: |
+  预期边界输出
+tags: [edge-case, error-handling]
+```
+
+### 用例3: 异常处理
+```yaml
+input: |
+  无效输入
+expected_error: |
+  预期错误信息
+tags: [error-handling]
+```
+
+## 性能指标
+
+- 平均响应时间: < 5s
+- 成功率目标: > 95%
+- 支持的最大输入大小: 10MB
+
+## 变更日志
+
+### v1.0.0 (YYYY-MM-DD)
+- 初始版本
+- 功能1
+- 功能2

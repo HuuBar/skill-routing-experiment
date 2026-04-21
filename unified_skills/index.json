@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-04-18",
+  "total_skills": 118,
+  "sources": {
+    "daymade": 44,
+    "vercel": 1,
+    "vishal": 55,
+    "anthropics": 17,
+    "tddworks": 1
+  },
+  "categories": {
+    "development": ["code-issue-fix", "test-case-generator", "github-ops", "terraform-skill", "mcp-builder"],
+    "research": ["deep-research", "fact-checker", "competitors-analysis"],
+    "productivity": ["excel-automation", "capture-screen", "continue-claude-work"],
+    "design": ["ui-designer", "algorithmic-art", "brand-guidelines"],
+    "content": ["transcript-fixer", "doc-coauthoring", "canvas-design"]
+  },
+  "index_by_source": {
+    "daymade": "./daymade/",
+    "vercel": "./vercel/",
+    "vishal": "./vishal/",
+    "anthropics": "./anthropics/",
+    "tddworks": "./tddworks/"
+  }
+}

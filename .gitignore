@@ -1,0 +1,58 @@
+# 忽略大型数据文件
+*.zip
+*.tar.gz
+datasets/majiayu-skills/registry.json
+datasets/skillrouter/data/*/
+!datasets/skillrouter/data/eval_core/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 缓存
+cache/
+*.cache
+
+# 实验结果（可选）
+results/*.json
+results/*.csv
+!results/experiment_report.md
+!results/quantitative_results.json
+
+# 环境变量
+.env
+.env.local
